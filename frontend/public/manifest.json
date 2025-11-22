@@ -1,0 +1,8 @@
+{
+  "short_name": "Campus Pulse",
+  "name": "Campus Pulse Feedback System",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
